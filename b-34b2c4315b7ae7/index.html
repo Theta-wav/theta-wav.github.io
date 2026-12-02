@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow,noarchive,nosnippet">
+<title>DataBankroll ranked lead brief · Dec 2026</title>
+<meta name="description" content="Private ranked lead brief prepared for Ryan Kurth, DataBankroll.">
+<link rel="stylesheet" href="style.css">
+</head><body>
+<header class="hero"><div class="wrap">
+<div class="eyebrow">Private brief · December 2026</div>
+<h1>DataBankroll <span>ranked lead brief</span></h1>
+<p class="sub">47 firms ranked by estimated fit to DataBankroll's data-valuation criteria, built from public information only. A starting list for qualification calls, not a valuation.</p>
+<div class="byline"><span>Prepared for <b>Ryan Kurth, DataBankroll</b></span><span>From <b>Theta (William Hensley)</b></span><span>Dec 2, 2026</span></div>
+<div class="metrics" id="metrics"></div>
+</div></header>
+<nav class="nav"><div class="wrap"><a href="#firms">Ranked firms</a><a href="#method">How it was scored</a><a href="#caveats">Caveats</a></div></nav>
+<main class="wrap">
+<section id="firms">
+<h2>Ranked firms</h2>
+<p class="lede">Tier 1 is a score of 90 or more, Tier 2 is 80 to 89, Tier 3 is below 80. Rank is the overall rank by score; ties are broken by headcount.</p>
+<div class="controls">
+<label>Industry<select id="fInd"></select></label>
+<label>Tier<select id="fTier"></select></label>
+<label>Sort<select id="fSort"><option value="rank">Rank (score)</option><option value="hc">Headcount</option></select></label>
+<div class="count" id="count"></div>
+</div>
+<div id="list"></div>
+</section>
+<section id="method">
+<h2>How it was scored</h2>
+<p class="lede">The score is an estimate out of 100 from public information. It does not measure any firm's actual files.</p>
+<p><code>Score = Industry fit (30) + Finance density (25) + Size (25) + Years in business (10) + Contact readiness (10)</code></p>
+<div class="method">
+<div><h4>Industry fit · 30</h4><p>Accounting, law, consulting and financial advisory score 30. Insurance and benefits score 15 as a partial fit. Anything else scores 0.</p></div>
+<div><h4>Finance density · 25</h4><p>High (25) for accounting, financial, and insurance and benefits including TPA. Medium (15) for law and consulting. Low (5) otherwise. This also drives the 10GB+ finance-records fit badge, which is an estimate.</p></div>
+<div><h4>Size · 25</h4><p><code>25 × min(1, ln(headcount ÷ 50) ÷ ln 12)</code>: zero at 50 staff, full marks at 600 or more.</p></div>
+<div><h4>Years · 10</h4><p>25+ years scores 10, 10 to 24 scores 7, 3 to 9 scores 4, unknown scores 0. Founding years come from the lead books or a sourced public lookup.</p></div>
+<div><h4>Contact readiness · 10</h4><p>A phone on file earns 5. A named public email with a recorded source earns 5 (3 if generic, undated or from a 2019 document).</p></div>
+</div>
+</section>
+</main>
+<footer id="caveats"><div class="wrap">
+<strong>Caveats</strong>
+<ul>
+<li>Everything here is an estimate from public information. No client data was accessed, and Ryan's Client Data Export Guide prompt was not run on any of these firms. Real counts come only from that prompt after a signed agreement.</li>
+<li>The finance-records fit badge is derived from the industry's finance density, not measured. It does not show that a firm holds 10GB or more.</li>
+<li>DataBankroll's published ranges (often around $1M for 50+ staff, $1M to $2M for 100+ staff; see databankroll.com) are ranges, not promises, and not a quote for any firm listed.</li>
+<li>Headcounts are as recorded in lead research, mostly from Accounting Today 2026 lists. Badges mark counts where sources differ, are attorneys only, or are partial.</li>
+<li>Growth signals are shown only where sourced; otherwise the card says none was noted. Emails are only those with a recorded public source.</li>
+<li>BELFOR Property Restoration is excluded from this brief and from every count on it.</li>
+<li>Whether a firm may license client-derived data depends on its own professional-conduct, confidentiality and contract obligations; not assessed here.</li>
+</ul>
+</div></footer>
+<script src="app.js"></script>
+</body></html>
